@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>고강도 스피드 트레이닝</title>
+  <script type="module" crossorigin src="./assets/index-DXzuxRtH.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CrB1Oe4b.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+
+<div id="setup" class="screen">
+  <h1>고강도 스피드 트레이닝</h1>
+  <div class="group">
+    <div class="label">시간</div>
+    <div class="opts" data-key="minutes">
+      <button data-v="5" class="on">5분</button>
+      <button data-v="10">10분</button>
+    </div>
+  </div>
+  <div class="group">
+    <div class="label">빠르기</div>
+    <div class="opts" data-key="speed">
+      <button data-v="fast" class="on">빠름</button>
+      <button data-v="faster">매우 빠름</button>
+      <button data-v="limit">한계</button>
+    </div>
+  </div>
+  <div class="group">
+    <div class="label">동작 하나 길이</div>
+    <div class="opts" data-key="slot">
+      <button data-v="10" class="on">10초</button>
+      <button data-v="5">5초</button>
+    </div>
+  </div>
+  <button id="start" disabled>불러오는 중…</button>
+</div>
+
+<div id="hud" class="hidden">
+  <div id="bar"><div id="barFill"></div></div>
+  <div id="name"></div>
+  <div id="next"><span class="k">다음</span><span id="nextName"></span></div>
+</div>
+
+<div id="count" class="hidden"></div>
+<div id="end" class="screen hidden"><div class="endText">끝</div></div>
+
+</body>
+</html>
